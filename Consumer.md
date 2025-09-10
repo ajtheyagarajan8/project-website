@@ -28,6 +28,10 @@
     - Custodial Services
     - Schools and Universities
 
+# Other Ombudsman Agencies
+## https://www.ombo.nsw.gov.au/complaints/complaints-we-can-help-you-with/complaints-other-organisations-can-help-you-with
+- List of other ombudsman for various areas/agencies.
+
 # NSW Fair Trading
 ## https://www.fairtrading.nsw.gov.au
 - Helps with complaints about:
