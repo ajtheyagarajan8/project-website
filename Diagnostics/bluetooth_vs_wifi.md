@@ -1,4 +1,4 @@
-# Blueetooth
+# Bluetooth
 - low power, wireless technology
 - uses short range radio providing way to connect nearby devices to each other.
 
