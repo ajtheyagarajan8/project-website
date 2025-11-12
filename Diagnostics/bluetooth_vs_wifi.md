@@ -1,4 +1,4 @@
-Bluetooth:
+# Blueetooth
 - low power, wireless technology
 - uses short range radio providing way to connect nearby devices to each other.
 
@@ -13,7 +13,7 @@ Bluetooth:
 - No password required to connect.
 
 
-Wi-Fi:
+# Wi-Fi:
 - Wireless technology that uses radio waves to allow devices to connect wireless to internet.
 - By connecting to wi-fi router (which in turn is connected to ISP).
 - Range is between 30-91m.
