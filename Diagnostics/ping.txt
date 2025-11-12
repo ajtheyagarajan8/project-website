@@ -1,4 +1,5 @@
-Ping
+# Ping
+
 Used to test network connectivity
 - if ping doesn't work, could be firewall or internet browser problem
 Tests Network Interface card (NIC)
