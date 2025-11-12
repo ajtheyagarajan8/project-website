@@ -1,3 +1,5 @@
+# Hotspot 
+
 Hotspot is actual location where people can access internet wirelessly through device.
 - Hotspot can be private or public location.
 
