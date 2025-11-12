@@ -1,4 +1,5 @@
 
+# IP Addresses
 IP address is identifier for computer/device on a network.
 
 IPv4 address is 32 bit numeric address. x.x.x.x
@@ -10,7 +11,7 @@ IP address has network address and host address.
 Network address is assigned to a network.
 Host address is assigned to hosts within the network.
 
-
+# Subnet Masks
 Subnet mask is the number resembling IP address
 
 Reveals how many bits in the IP address are used for the network address by masking the network portion of the IP address.
