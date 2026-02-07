@@ -1,0 +1,19 @@
+LABELS = [
+    "politics",
+    "business",
+    "markets",
+    "technology",
+    "world",
+    "science",
+    "health",
+    "sports",
+    "entertainment"
+]
+Step 1
+Pick 5–8 labels you want to support.
+Step 2
+For each label, find one RSS feed that clearly matches it.
+Step 3
+Auto-label articles based on feed.
+Step 4
+Train TF-IDF + Logistic Regression.

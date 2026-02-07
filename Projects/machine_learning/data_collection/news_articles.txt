@@ -1,0 +1,3 @@
+https://www.theguardian.com/au/sport/rss
+https://feeds.bbci.co.uk/news/rss.xml
+https://www.smh.com.au/rss/feed.xml
