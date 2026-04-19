@@ -1,5 +1,5 @@
 import React from "react";
-
+import '../styles/Footer.css'
 function Footer() {
     return (
         <footer className="footer">
@@ -9,6 +9,7 @@ function Footer() {
                     <ul>
                         <li> <a href="#">GitHub</a></li>
                         <li> <a href="#">LinkedIn</a></li>
+                        <li> <a href="#">YouTube</a></li>
                     </ul>
 
                 </div>
